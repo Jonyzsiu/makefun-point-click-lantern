@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Pip &amp; the Last Lantern — a point and click adventure</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #14100c;
+    font-family: Georgia, 'Times New Roman', serif;
+    overflow: hidden;
+  }
+  #stage {
+    position: absolute; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+  }
+  canvas {
+    display: block;
+    max-width: 100vw; max-height: 100vh;
+    width: auto; height: auto;
+    box-shadow: 0 0 60px rgba(0,0,0,0.8);
+    cursor: default;
+  }
+  #fallback {
+    color: #e8d9b0; text-align: center; padding: 2em;
+    display: none;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="800"></canvas>
+</div>
+<div id="fallback">Pip &amp; the Last Lantern needs a browser with JavaScript and canvas.</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
